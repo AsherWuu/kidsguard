@@ -1,0 +1,15 @@
+[package]
+name = "rustcopy"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arboard = "=3.6.1"
+crossbeam-channel = "=0.5.15"
+eframe = { version = "=0.34.2", features = ["default_fonts", "wgpu"] }
+egui = "=0.34.2"
+rdev = { version = "=0.5.3", features = ["unstable_grab"] }
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.150"
+tray-icon = "=0.24.0"
+windows = { version = "=0.62.2", features = ["Win32_Foundation", "Win32_System_Registry", "Win32_UI_Input_KeyboardAndMouse"] }
