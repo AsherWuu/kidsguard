@@ -4,6 +4,12 @@
 
 Initial public release of RustCopy.
 
+### Release Assets
+
+- Version: `v0.1.0`
+- Windows x64: `kidsguard-v0.1.0-windows-x64.zip`
+- SHA256: `8E3755FE4F2297D76B47ACB1865FF8E663AD590307886099B14AC5E9EE17714C`
+
 ### Highlights
 
 - Clipboard history with click-to-reuse entries.
@@ -31,7 +37,7 @@ The generated executable is:
 target\release\rustcopy.exe
 ```
 
-For GitHub Releases, attach the built executable or a zip archive containing the executable and this README.
+For GitHub Releases, attach `kidsguard-v0.1.0-windows-x64.zip`, which contains the executable and release documents.
 
 ### Permissions
 
